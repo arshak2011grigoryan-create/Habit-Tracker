@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.card {
+    width: 550px;
+    background-color: rgb(150, 143, 143);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: rgb(0, 0, 0);
+    margin: 10px;
+}
+
+#input {
+    height: 40px;
+    background-color: rgb(66, 65, 65);
+    border-radius: 20px;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    border: none;
+}
+#input::placeholder {
+    color: rgb(163, 160, 160);
+}
+
+.add {
+    margin: 10px;
+}
+
+.addinput {
+    display: flex;
+    gap: 10px;
+}
+
+.buttonadd {
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    font-size: 35px;
+    background-color: rgb(66, 65, 65);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.habit {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 480px;
+    height: auto;
+    border-radius: 20px;
+    background-color: rgb(177, 173, 173);
+    word-wrap: break-word;
+}
+
+.complected {
+    display: flex;
+    gap: 10px;
+}
+
+.buttoncompl {
+    width: 15px;
+    height: 15px;
+    font-size: 15px;
+    background-color: rgb(177, 173, 173);
+    border: none;
+    cursor: pointer;
+}
+
+.habitp {
+    width: 280px;
+}
+
+.edit {
+    display: flex;
+    gap: 10px;
+}
+
+.editbutton {
+    background-color: rgb(177, 173, 173);
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.editinput {
+    display: flex;
+    gap: 10px;
+}
+
+.buttoninput {
+    background-color: rgb(177, 173, 173);
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    font-size: 35px;
+    border-radius: 20px;
+    background-color: rgb(66, 65, 65);
+    color: rgb(255, 255, 255);
+}
+
+.inputedit {
+    width: 280px;
+    height: 40px;
+    background-color: rgb(66, 65, 65);
+    border-radius: 20px;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    border: none;
+}
+
+.deletebutton {
+    background-color: rgb(177, 173, 173);
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+}
